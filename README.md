@@ -4,3 +4,4 @@ I like exploring what AI can do and finding ways to turn ideas into something us
 
 ## ⭐ Featured Projects
 
+🤖 [LLM-Based Robot Task Planning in Simulation](https://github.com/Vishalini1703/LLM-Based-Robot-Task-Planning-in-Simulation) - A robot task-planning system that turns natural-language instructions into executable actions, combining LLMs, structured planning and robotic simulation in Webots.
